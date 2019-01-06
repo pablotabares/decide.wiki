@@ -2,7 +2,7 @@
 
 ## Grupo 1
 
-## Id de ópera: 131
+## ID de Ópera: 131
 
 ## Miembros del grupo:
 * Perejón Linares, Pablo: 5
