@@ -26,11 +26,13 @@ Como se ha dicho en el resumen, hemos trabajado sobre el módulo de visualizaci�
 
 ### 5. Entorno de desarrollo
 
-### 6. Gestión de incidencias
+### 6. Gestión de incidencias (miguel)
+
 
 ### 7. Gestión de depuración
 
-### 8. Gestión del código fuente
+### 8. Gestión del código fuente (miguel)
+
 
 ### 9. Gestión de la construcción e integración contínua
 
