@@ -54,6 +54,17 @@ Los commits seguirán un formato similar a las Ias Issues donde tendrán **Visua
 
 
 ### 9. Gestión de la construcción e integración contínua
+Para la integración contínua hemos usado la herramienta **Travis**, cuya documentación oficial se encuentra [aquí](https://docs.travis-ci.com/). Mediante esta herramienta, se realiza un proceso en el que se instalan las tecnologías necesarias en un entorno cerrado, y en el cuál se realizan una serie de funciones para comprobar la integridad del código, todo ello especificado en un archivo oculto llamado [_.travis.yml_](https://github.com/pablotabares/decide/blob/ortosia-visualizacion-prepro/.travis.yml).
+
+En nuestra rama [_ortosia-visualizacion-prepro](https://github.com/pablotabares/decide/tree/ortosia-visualizacion-prepro), tenemos una configuración de esta herramienta que realiza los siguientes pasos:
+* Se especifica el uso del lenguaje **Python 3.6.6**
+* Instala las tecnologías necesarias, como frameworks o bases de datos desde el archivo _requirements.txt_
+* Accede a la carpeta de Docker y hace un _docker-compose up -d_, lo cuál monta las tres imágenes de Docker de decide (web, base de datos y nginx) mediante lo especificado en el archivo _docker-compose.yml_, y luego lanza las tres imágenes
+* Realiza un _docker exec -ti decide_web ./manage.py test_, lo cuál realiza los tests implementados en el código desde la imagen de docker_web
+* Por último, se pretendía la implementación con **Heroku**, de manera que al realizarse el Job en Travis sin ningún error, se subiera automáticamente el código a un servidor de Heroku
+
+Esto último no ha sido posible debido a un error del cuál no se ha encontrado una solución óptima. El mensaje de error que nos proporciona Travis es el siguiente: _"Invalid credentials provided"_. Es debido a que no acepta el _api_key_ encriptado ya que no lo reconoce como válido.
+Por otro lado, en la rama [_ortosia-visualizacion_](https://github.com/pablotabares/decide/tree/ortosia-visualizacion) se ha implementado todo el código realizado por el resto de los subsistemas, _mergeado_ directamente desde la rama [_ortosia-prepro_](https://github.com/pablotabares/decide/tree/ortosia-prepro). Por lo tanto, en esta rama encontramos otra configuración de Travis donde realizamos algunas acciones adicionales, como un _sonar-scanner_, mediante la herramienta **Sonar**, que verifica la calidad del código.
 
 ### 10. Gestión de liberaciones, despliegue y entregas
 
