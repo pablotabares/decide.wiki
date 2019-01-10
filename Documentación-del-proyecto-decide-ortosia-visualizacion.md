@@ -36,7 +36,15 @@ Las Issues que provengan de parte de otro equipo deben estar etiquetadas como **
 
 ### 7. Gestión de depuración
 
-### 8. Gestión del código fuente (miguel)
+### 8. Gestión del código fuente
+Para la gestión de código fuente usamos Git, el uso de la herramienta viene profundamente descrito en su [documentación](https://git-scm.com/doc), por tanto, no se describirá en profundidad como se usa, sino la gestión de código dentro de nuestro subsistema.
+
+Como repositorio general contamos con un [fork](https://github.com/pablotabares/decide) del repositorio de DECIDE de la universidad para todos los miembros de Ortosia. En este repositorio encontramos diferentes ramas, nos ceñiremos a las 2 que pertenecen al subsistema de visualización que son: [ortosia-visualizacion-prepro](https://github.com/pablotabares/decide/tree/ortosia-visualizacion-prepro) y [ortosia-visualizacion](https://github.com/pablotabares/decide/tree/ortosia-visualizacion).
+
+La rama de preprocesado es la rama de desarrollo principal de proyecto, en la misma subirán commits todos los miembros del equipo según se realicen incrementos de funcionalidad importantes, nos hemos limitado a 3 commits por cada incidencia como máximo para no saturar el repositorio y de esta manera no pisar el trabajo de los compañeros.
+Cada vez que se consiga una versión estable del proyecto se realizará un [merge](https://github.com/pablotabares/decide/commit/4a658a906b14360344df392fb80f5f0152129373)  con la rama de ortosia-visualizacion, de esta manera siempre habrá un backup donde volver en caso de un error demasiado grave en la rama de postprocesado.
+
+Los commits seguirán un formato similar a las Ias Issues donde tendrán **Visualizer – Commit_Tilte** como titulo y luego una desripcion de lo realizado en el commit asi como la issue a la que pertenece el mismo. En el siguiente [enlace](https://github.com/pablotabares/decide/commit/cfaa75c0f4f9bdaa8a93a8221a5a3a55e6a275a3) vemos un ejemplo de un commit realizado por un miembro de visualización. 
 
 
 ### 9. Gestión de la construcción e integración contínua
