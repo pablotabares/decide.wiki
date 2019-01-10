@@ -56,7 +56,7 @@ Los commits seguirán un formato similar a las Ias Issues donde tendrán **Visua
 ### 9. Gestión de la construcción e integración contínua
 Para la integración contínua hemos usado la herramienta **Travis**, cuya documentación oficial se encuentra [aquí](https://docs.travis-ci.com/). Mediante esta herramienta, se realiza un proceso en el que se instalan las tecnologías necesarias en un entorno cerrado, y en el cuál se realizan una serie de funciones para comprobar la integridad del código, todo ello especificado en un archivo oculto llamado [_.travis.yml_](https://github.com/pablotabares/decide/blob/ortosia-visualizacion-prepro/.travis.yml).
 
-En nuestra rama [_ortosia-visualizacion-prepro](https://github.com/pablotabares/decide/tree/ortosia-visualizacion-prepro), tenemos una configuración de esta herramienta que realiza los siguientes pasos:
+En nuestra rama [_ortosia-visualizacion-prepro_](https://github.com/pablotabares/decide/tree/ortosia-visualizacion-prepro), tenemos una configuración de esta herramienta que realiza los siguientes pasos:
 * Se especifica el uso del lenguaje **Python 3.6.6**
 * Instala las tecnologías necesarias, como frameworks o bases de datos desde el archivo _requirements.txt_
 * Accede a la carpeta de Docker y hace un _docker-compose up -d_, lo cuál monta las tres imágenes de Docker de decide (web, base de datos y nginx) mediante lo especificado en el archivo _docker-compose.yml_, y luego lanza las tres imágenes
