@@ -50,7 +50,7 @@ Como repositorio general contamos con un [fork](https://github.com/pablotabares/
 La rama de preprocesado es la rama de desarrollo principal de proyecto, en la misma subirán commits todos los miembros del equipo según se realicen incrementos de funcionalidad importantes, nos hemos limitado a 3 commits por cada incidencia como máximo para no saturar el repositorio y de esta manera no pisar el trabajo de los compañeros.
 Cada vez que se consiga una versión estable del proyecto se realizará un [merge](https://github.com/pablotabares/decide/commit/4a658a906b14360344df392fb80f5f0152129373)  con la rama de ortosia-visualizacion, de esta manera siempre habrá un backup donde volver en caso de un error demasiado grave en la rama de postprocesado.
 
-Los commits seguirán un formato similar a las Ias Issues donde tendrán **Visualizer – Commit_Tilte** como titulo y luego una desripcion de lo realizado en el commit asi como la issue a la que pertenece el mismo. En el siguiente [enlace](https://github.com/pablotabares/decide/commit/cfaa75c0f4f9bdaa8a93a8221a5a3a55e6a275a3) vemos un ejemplo de un commit realizado por un miembro de visualización. 
+Los commits seguirán un formato similar a las las Issues donde tendrán **Visualizer – Commit_Tilte** como titulo y luego una desripcion de lo realizado en el commit asi como la issue a la que pertenece el mismo. En el siguiente [enlace](https://github.com/pablotabares/decide/commit/cfaa75c0f4f9bdaa8a93a8221a5a3a55e6a275a3) vemos un ejemplo de un commit realizado por un miembro de visualización. 
 
 
 ### 9. Gestión de la construcción e integración contínua
@@ -82,6 +82,20 @@ En cuanto a la política de nombrado e identificación de los entregables se ha 
 
 
 ### 11. Mapa de herramientas
+
+[Docker](https://www.docker.com/): Docker es un software para la gestión de contenedores, mediante Docker hemos montado una imagen de Decide que incluye todo lo necesario para tener un sistema de votación totalmente funcional. Docker nos permite tener el contenedor aislado para poder trabajar con el.
+
+[Decide](https://github.com/wadobo/decide): Sistema de votación educativo que utilizamos para realizar los distintos procesos de gestión de código que nos enseñan en la asignatura. Necesita de docker para poder lanzar la imagen y Github para poder proporcionar el código a los alumnos mediante un fork.
+
+[Github](https://github.com): Github es una plataforma de repositorio de código online que permite la gestión de código por parte de miles de usuarios. Soporta gestión de versiones, incidencias, tareas y muchas más funcionalidades. Gracias a Github somos capaces de separar el proyecto en ramas en las que trabajar en distintas partes del proyecto. Necesitamos Github para poder obtener el código de Decide y subir las distintas versiones que vamos desarrollando, aplicar las pruebas de Travis y hacer el despliegue de heroku.
+
+[Travis](https://travis-ci.org/): Travis es un servicio de integracion que permite construir y testear software de proyectos alojados en Github, con Travis comprobamos que nuestro código está bien costruido. Lo necesitamos para probar las distintas releases que hagamos de nuestro código antes de hacer un  merge con las demás ramas. Travis necesita de Github para, a través de un repositorio, construir y testear el código.
+
+[Heroku](https://www.heroku.com/): Heroku es una _plataforma como servicio_ de computación en la Nube. Heroku nos proporciona de manera gratuita los servidores (y su mantenimiento) para desplegar nuestra aplicación. Utilizamos Heroku para hacer el despliegue de las versiones que consideremos completas. Necesita de Github para, a través de un repositorio, hacer el despliegue.
+
+[Visual Studio](https://visualstudio.microsoft.com/): Visual Studio es el entorno de desarrollo que utilizamos para trabajar el código de Decide, permite la integración con el repositorio de Github para resaltarnos los conflictos en las versiones de los archivos al hacer un git pull. También se puede asociar una libreria de Python para ayudarnos a programar. Visual Studio es recomendable, pero no estrictamente necesario, para trabajar con Decide y Github.
+
+[Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/): Navegador gratuito mediante el cual nos conectamos a la aplicacion web de Decide. Es necesario para poder realizar las votaciones y comprobar que las modificaciones que hemos relizado en Decide funcionan como esperamos.
 
 ### 12. Ejercicio de propuesta de cambio
 
