@@ -69,7 +69,15 @@ A la hora de probar Travis es necesario hacer un _push_ para que se ejecute. Por
 
 Por otro lado, en la rama [ortosia-visualizacion](https://github.com/pablotabares/decide/tree/ortosia-visualizacion) se ha implementado todo el código realizado por el resto de los subsistemas, _mergeado_ directamente desde la rama [ortosia-prepro](https://github.com/pablotabares/decide/tree/ortosia-prepro). Por lo tanto, en esta rama encontramos otra configuración de Travis donde realizamos algunas acciones adicionales, como un _sonar-scanner_, mediante la herramienta **Sonar**, que verifica la calidad del código, o la subida automática a Heroku mediante una imagen de Docker..
 
+
 ### 10. Gestión de liberaciones, despliegue y entregas
+
+En cuanto a la gestión de liberaciones hemos elegido como licencia de software [GNU Project](https://www.gnu.org/licenses/copyleft.en.html), es decir, Copy Left. Creado por Richard Stallman, mediante CopyLeft se les da la libertad y control a los a los usuarios en sus sistemas siempre y cuando colaboren en el desarrollo del software. Los usuarios son libres de ejecutar el software, compartirlo, estudiarlo y modificarlo, manteniendolo siempre como software libre. Todos los usuarios tienen los mismo derechos.
+
+Para el despliegue hemos utilizado [Heroku](https://www.heroku.com/). Heroku es una _plataforma como servicio_ de computación en la Nube. Heroku nos proporciona de manera gratuita los servidores (y su mantenimiento) para desplegar nuestra aplicación. La comunicación con heroku se hace desde el propio terminal. Tras crear nuestra aplicación de heroku, siguiendo estos [pasos] (https://devcenter.heroku.com/articles/getting-started-with-python) para nuestro usuario enviamos el código haciendo un git push, esto se considera como una release.
+
+Las entregas las hemos ido realizando de forma escalada. Tenemos tres ramas, la rama ortosia-visualizacion-prepro es la rama que utilizamos para trabajar el código, en esta rama hemos ido probando las modificaciones y nuevos métodos desarrollados, cuando uno de los miembros está satisfecho con los resultados obtenidos sube sus cambios a esta rama. Una vez que se ha comprobado que los cambios subidos a esta rama son totalmente funcionales y no contienen errores unimos la rama con ortosia-visualizacion. Esta rama es una versión sin errores la cual utilizaremos tanto para tener una versión correcta de nuestro código cómo para enviar los cambios a la rama principal. La rama principal Master contiene todos los cambios de todos los grupos de trabajo, por lo que para que podamos subir a esta rama nuestros cambios deberemos hacer una pull request al administrador. Una vez nos conceda permiso se subirán los cambios a la rama principal para que esten disponibles para todos los miembros.
+
 
 ### 11. Mapa de herramientas
 
