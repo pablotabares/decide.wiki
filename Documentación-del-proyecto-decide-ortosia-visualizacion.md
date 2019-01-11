@@ -64,7 +64,10 @@ En nuestra rama [ortosia-visualizacion-prepro](https://github.com/pablotabares/d
 * Por último, se pretendía la implementación con **Heroku**, de manera que al realizarse el Job en Travis sin ningún error, se subiera automáticamente el código a un servidor de Heroku
 
 Esto último no ha sido posible debido a un error del cuál no se ha encontrado una solución óptima. El mensaje de error que nos proporciona Travis es el siguiente: _"Invalid credentials provided"_. Es debido a que no acepta el _api_key_ encriptado ya que no lo reconoce como válido.
-Por otro lado, en la rama [ortosia-visualizacion](https://github.com/pablotabares/decide/tree/ortosia-visualizacion) se ha implementado todo el código realizado por el resto de los subsistemas, _mergeado_ directamente desde la rama [ortosia-prepro](https://github.com/pablotabares/decide/tree/ortosia-prepro). Por lo tanto, en esta rama encontramos otra configuración de Travis donde realizamos algunas acciones adicionales, como un _sonar-scanner_, mediante la herramienta **Sonar**, que verifica la calidad del código.
+
+A la hora de probar Travis es necesario hacer un _push_ para que se ejecute. Por ello, el miembro del grupo **Pablo Perejón Linares**, encargado de realizar esta configuración, tiene una serie de _commits_ asociados haciendo pequeñas modificaciones, tanto en el archivo [_.travis.yml._](https://github.com/pablotabares/decide/blob/ortosia-visualizacion-prepro/.travis.yml) como en el archivo [_Dockerfile_](https://github.com/pablotabares/decide/blob/ortosia-visualizacion-prepro/docker/Dockerfile), siendo conscientes de que quizás estas no sean las mejores prácticas.
+
+Por otro lado, en la rama [ortosia-visualizacion](https://github.com/pablotabares/decide/tree/ortosia-visualizacion) se ha implementado todo el código realizado por el resto de los subsistemas, _mergeado_ directamente desde la rama [ortosia-prepro](https://github.com/pablotabares/decide/tree/ortosia-prepro). Por lo tanto, en esta rama encontramos otra configuración de Travis donde realizamos algunas acciones adicionales, como un _sonar-scanner_, mediante la herramienta **Sonar**, que verifica la calidad del código, o la subida automática a Heroku mediante una imagen de Docker..
 
 ### 10. Gestión de liberaciones, despliegue y entregas
 
