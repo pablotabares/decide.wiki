@@ -45,21 +45,21 @@ Los cambios realizados en este subsistema son los siguientes:
 ### 4. Planificación del proyecto
 La planificación del proyecto ha sido dividida en tres iteraciones, una por cada Milestone.
 
-* **Primer Milestone**: implementación de [Bootstrap](https://getbootstrap.com/) y mejora visual del sistema de resultados incluyendo una tabla de resultados. 
+**Primer Milestone**: implementación de [Bootstrap](https://getbootstrap.com/) y mejora visual del sistema de resultados incluyendo una tabla de resultados. 
 
 Asignado a: Pablo Perejón.
 
-*  **Segundo Milestone**: creación del método mencionado en el apartado anterior y de las gráficas _Doughnut_ sobre la participación y _Doughnut_ y _Semi-Doughnut_ sobre los resultados. 
+**Segundo Milestone**: creación del método mencionado en el apartado anterior y de las gráficas _Doughnut_ sobre la participación y _Doughnut_ y _Semi-Doughnut_ sobre los resultados. 
 
 Método asignado a: Luis Candelario y Luis Gil.
 Gráficas asignadas a: Miguel Bermudo.
 
-*  **Tercer Milestone**: creación de gráficas _Doughnut_ y _Semi-Doughnut_ sobre los resultados y un botón que las haga dinámicas e intercambiables. Además, una batería de pruebas del método mencionado previamente.
+**Tercer Milestone**: creación de gráficas _Doughnut_ y _Semi-Doughnut_ sobre los resultados y un botón que las haga dinámicas e intercambiables. Además, una batería de pruebas del método mencionado previamente.
 
 Asignado a: Jesús García Sierra.
 
 ### 5. Entorno de desarrollo
-
+En el entorno de desarrollo del equipo hemos utilizado [Visual Studio](https://code.visualstudio.com/Download) (instalado como un archivo _.exe_) montado sobre el sistema operativo [Ubuntu](https://www.ubuntu.com/). El lenguaje de programación que hemos utilizado es **Python 3.6.6** (para instalarlo tendremos que ejecutar el comando _sudo apt-get install python3.6_ desde la terminal de **Ubuntu**). 
 ### 6.  Gestión de incidencias 
 La gestión de Incidencias se ha implementado usando GitHub y su sistema de _Issues_. Por cada incidencia del proyecto se crea una _Issue_ nueva, estas llevan un formato concreto que consiste en _**“nombredelarama-titulo de la Issue”**_, tanto la rama como el titulo deben estar en inglés, a continuación de esto se añadirá un comentario descriptivo sobre de que trata esa Issue, por ejemplo, en el siguiente [enlace](https://github.com/pablotabares/decide/issues/44) se muestra un ejemplo de una _Issue _realizada por uno de los miembros del equipo de visualización.
 
