@@ -12,7 +12,8 @@
 * García Sierra, Jesús: 5
 
 ## Enlaces de interés:
-* [Repositorio del código](https://github.com/pablotabares/decide/tree/ortosia-visualizacion)
+* [Repositorio del código de la rama principal ortosia-visualizacion](https://github.com/pablotabares/decide/tree/ortosia-visualizacion)
+* [Repositorio del código de la rama de preprocesado ortosia-visualizacion-prepro](https://github.com/pablotabares/decide/tree/ortosia-visualizacion-prepro)
 * [Sistema desplegado con los cambios de todo el grupo](http://decide-ortosia.herokuapp.com/admin/) (**Usuario:** root, **contraseña:** root1234)
 * [Sistema desplegado solo con nuestros cambios](https://ortosia-visualizacion-prepro.herokuapp.com/admin/) (**Usuario:** decide, **contraseña:** decidedecide)
 
