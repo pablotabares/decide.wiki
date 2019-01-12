@@ -29,17 +29,19 @@ Como conclusiones, el grupo ha aprendido a trabajar junto a otros equipo que des
 ### 2. Introducción y contexto
 Como se ha dicho en el resumen, hemos trabajado sobre el módulo de visualización de Decide. Decide es una plataforma de votación online desarrollada por **Wadobo** para los alumnos de la asignatura **EGC**. El módulo de visualización tiene una sola funcionalidad: mostrar los resultados de la votación una vez terminada y, aparte, nosotros hemos añadido otras funcionalidades, como datos de participación. Este proyecto está subido en **GitHub**, en un repositorio de Wadobo, del que la ETSII tiene un _fork_ a un repositorio propio. Desde ese repositorio de la ETSII, nuestro grupo ha hecho otro _fork_ para trabajar sobre él, algo que veremos más detalladamente en el punto 8. Existen distintos grupos de Decide, dependiendo del horario de clase. Nosotros estamos en el grupo **Decide-Ortosia**. Ese grupo se divide en tantos subgrupos como módulos del sistema haya, y nosotros somos el subgrupo de visualización, llamándonos por lo tanto **Decide-Ortosia-Visualizacion**.
 ### 3. Descripción del sistema
-Como hemos mencionado anteriormente, **Decide** es una aplicación con un sistema de votos online. Arquitectonicamente se divide en distintos módulos el sistema. Concretamente 8:
+Como hemos mencionado anteriormente, **Decide** es una aplicación con un sistema de votos online. Arquitectonicamente se divide en distintos módulos el sistema: Autenticación, Censo, Votaciones, Cabina de votación, Almacenamiento de votos, Recuento / MixNet, Post-procesado y Visualización de resultados. Para más información podemos dirigirnos a la documentación oficial sobre **Decide** de [Wadobo](https://github.com/wadobo/decide/blob/master/doc/subsistemas.md).
+
+El subsistema de **Decide** sobre el que hemos trabajado es _Visualización de Resultados_, encargado de mostrar los resultados de la votación y estadísticas así como datos y gráficas sobre la votación. Este módulo está relacionado con _Post-procesado_, encargado de procesar los datos almacenados de las votaciones para que el resultado sea legible.
+
+Los cambios realizados en este subsistema son los siguientes:
+* Creación de un método para obtener los datos del censo y las votaciones en la página de visualización. Para ello se ha modificado _views.py_ añadiendo el método _get_context_data_.
+* Se ha implementado [Bootstrap](https://getbootstrap.com/) para mejorar el aspecto visual de la página de resultados.
+* Introducción de una tabla de resultados sobre el censo y la votación obteniendo los datos que genera el método generado previamente (nombrado en el primer punto).
+* Generación de gráficas _Doughnut_ y _Semi-Doughnut_ sobre los resultados de la votación incluyendo un botón para intercalar entre estos dos gráficos.
+* Generación de gráficas de _Barras_ y _Polar_ sobre los resultados de la votación.
+* Generación de gráfica _Doughnut_ sobre la participación en la votación.
 
 
-* Autenticación. Encargado de asegurar la autenticación e identidad de los votantes de forma segura y encriptada.
-* Censo
-* Votaciones
-* Cabina de votación
-* Almacenamiento de votos
-* Recuento / MixNet
-* Post-procesado
-* Visualización de resultados
 ### 4. Planificación del proyecto
 
 ### 5. Entorno de desarrollo
