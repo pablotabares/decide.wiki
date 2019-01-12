@@ -117,3 +117,14 @@ Finalmente comprobaremos que se ha introducido el cambio en nuestra rama de **Gi
 
 
 ### 13. Conclusiones y trabajo futuro
+
+Como conclusión final, podemos destacar que finalmente el grupo ha conseguido los objetivos que pretende la asignatura en los que se contempla el aprendizaje sobre la gestión del despliegue, el uso de git, la gestión de incidencias o la integración continua entre otros. Además, se han conocido numerosas herramientas que en un futuro nos serán de valor sin duda alguna en nuestro ámbito profesional.
+
+Cabe destacar que se han cumplido satisfactoriamente cada uno de los entregables o hitos propuestos incrementando en cada uno de ellos la funcionalidad de nuestro subsistema, en concreto, el de visualización. Este subsistema además nos proporcionó una mejor visión de cómo evoluciona el mismo debido a que son perceptibles visualmente cada uno de los cambios propuestos y realizados. En cuanto a la organización interna del grupo es necesario destacar la buena comunicación, involucración y actitud de cada uno de sus miembros fomentando así un buen clima de trabajo.
+Adicionalmente, algunos de los miembros del grupo no se conocían de forma personal previamente lo cual ha supuesto un extra debido a que esta relación profesional podrá volver a darse a la hora de realizar un nuevo proyecto.
+
+En cuanto a los posibles cambios que podrían darse en un futuro en nuestro subsistema podríamos contemplar los siguientes:
+
+* Adición de más datos de participación.Actualmente los datos existentes dados por defecto de cada uno de los votantes son escasos por lo que sería interesante incrementar la comunicación con los demás subgrupos para que se añadan campos extra de cada votante tales como género, edad o localización y no tan solo el voto que ha elegido en cuestión. Esto podría ocasionar un amplio número de nuevas representaciones gráficas con los datos comentados anteriormente enriquecimiento la vista final.
+
+* Gráficas en tiempo real. También sería interesante que en el nuevo proyecto proporcionado a los estudiantes la vista final pudiese ser visitada sin que la votación y el recuento de votos final haya finalizado. Esto supondría un enriquecimiento ya que serían posibles el uso de gráficas a tiempo real que se muestren el estado de la votación en directo para ver su progreso cuando lo deseemos.
