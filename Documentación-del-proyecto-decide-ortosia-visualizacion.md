@@ -29,7 +29,17 @@ Como conclusiones, el grupo ha aprendido a trabajar junto a otros equipo que des
 ### 2. Introducción y contexto
 Como se ha dicho en el resumen, hemos trabajado sobre el módulo de visualización de Decide. Decide es una plataforma de votación online desarrollada por **Wadobo** para los alumnos de la asignatura **EGC**. El módulo de visualización tiene una sola funcionalidad: mostrar los resultados de la votación una vez terminada y, aparte, nosotros hemos añadido otras funcionalidades, como datos de participación. Este proyecto está subido en **GitHub**, en un repositorio de Wadobo, del que la ETSII tiene un _fork_ a un repositorio propio. Desde ese repositorio de la ETSII, nuestro grupo ha hecho otro _fork_ para trabajar sobre él, algo que veremos más detalladamente en el punto 8. Existen distintos grupos de Decide, dependiendo del horario de clase. Nosotros estamos en el grupo **Decide-Ortosia**. Ese grupo se divide en tantos subgrupos como módulos del sistema haya, y nosotros somos el subgrupo de visualización, llamándonos por lo tanto **Decide-Ortosia-Visualizacion**.
 ### 3. Descripción del sistema
+Como hemos mencionado anteriormente, **Decide** es una aplicación con un sistema de votos online. Arquitectonicamente se divide en distintos módulos el sistema. Concretamente 8:
 
+
+* Autenticación. Encargado de asegurar la autenticación e identidad de los votantes de forma segura y encriptada.
+* Censo
+* Votaciones
+* Cabina de votación
+* Almacenamiento de votos
+* Recuento / MixNet
+* Post-procesado
+* Visualización de resultados
 ### 4. Planificación del proyecto
 
 ### 5. Entorno de desarrollo
