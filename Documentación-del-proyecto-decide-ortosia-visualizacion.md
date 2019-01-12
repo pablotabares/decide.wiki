@@ -43,6 +43,20 @@ Los cambios realizados en este subsistema son los siguientes:
 
 
 ### 4. Planificación del proyecto
+La planificación del proyecto ha sido dividida en tres iteraciones, una por cada Milestone.
+
+* **Primer Milestone**: implementación de [Bootstrap](https://getbootstrap.com/) y mejora visual del sistema de resultados incluyendo una tabla de resultados. 
+
+Asignado a: Pablo Perejón.
+
+*  **Segundo Milestone**: creación del método mencionado en el apartado anterior y de las gráficas _Doughnut_ sobre la participación y _Doughnut_ y _Semi-Doughnut_ sobre los resultados. 
+
+Método asignado a: Luis Candelario y Luis Gil.
+Gráficas asignadas a: Miguel Bermudo.
+
+*  **Tercer Milestone**: creación de gráficas _Doughnut_ y _Semi-Doughnut_ sobre los resultados y un botón que las haga dinámicas e intercambiables. Además, una batería de pruebas del método mencionado previamente.
+
+Asignado a: Jesús García Sierra.
 
 ### 5. Entorno de desarrollo
 
