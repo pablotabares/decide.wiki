@@ -13,7 +13,8 @@
 
 ## Enlaces de interés:
 * [Repositorio del código](https://github.com/pablotabares/decide/tree/ortosia-visualizacion)
-* [Sistema desplegado](https://decide-ortosia-visualizacion.herokuapp.com/admin/) (**Usuario:** decide, **contraseña:** decidedecide)
+* [Sistema desplegado con los cambios de todo el grupo](http://decide-ortosia.herokuapp.com/admin/) (**Usuario:** root, **contraseña:** root1234)
+* [Sistema desplegado solo con nuestros cambios](https://ortosia-visualizacion-prepro.herokuapp.com/admin/) (**Usuario:** decide, **contraseña:** decidedecide)
 
 ***
 ### 1. Resumen
