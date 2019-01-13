@@ -121,18 +121,22 @@ Para instalar el entorno de desarrollo del sistema común se deben seguir los si
 1. Instalar el IDE, Docker, Python, postgres y git.
 2. Clonar el repositorio de git
 3. Configurar local\_setting.py basándose en local\_setting.example.py (se encuentra en el directorio decide/decide/local\_setting.example.py
-4. Instalar las dependencias de requirements.txt [pip install -r requirements.txt]
-5. Crear la base de datos de postgres [sudo su – postgres
+4. Instalar las dependencias de requirements.txt 
+`pip install -r requirements.txt`
+5. Crear la base de datos de postgres 
+```
+sudo su – postgres
+psql -c "create user decide with password 'decide'"
+psql -c "create database decide owner decide";
+```
+1. Dentro del directorio decide/decide realizamos la primera migración 
+```
+./manage.py migrate
+./manage.py createsuperuser
+```
 
-psql -c &quot;create user decide with password &#39;decide&#39;&quot;
-
-psql -c &quot;create database decide owner decide&quot; ]
-
-1. Dentro del directorio decide/decide realizamos la primera migración [./manage.py migrate
-
-./manage.py createsuperuser]
-
-1. Se ejecuta el servidor local [./manage.py runserver]
+1. Se ejecuta el servidor local 
+`./manage.py runserver`
 
 A continuación se detallan las características de los entornos de desarrollo de cada una de las diferentes cabinas desarrolladas.
 
@@ -274,7 +278,7 @@ A continuación se detallan los elementos de Ilustración 1:
 
 **Problema** : Existen en desarrollo 4 cabinas completamente diferentes, la base web, el bot de telegram, el bot de slack y la cabina en unity. Estos subsistemas son muy diferentes unos de otros y añaden mucho contenido nuevo a la rama ortosia-cabina (claro ejemplo la cabina de unity que añade muchos recursos). Esto provoca que cada vez que se quiera bajar la rama se obligue al usuario a bajar muchos recursos que pueden resultarle completamente innecesarios.
 
-Tras una reunión **REFERENCIA AL ACTA DE REUNIÓN** decidimos que lo mejor sería reestructurar el repositorio creando una organización que contenga un repositorio por cada funcionalidad. Además, a excepción de la cabina web, las cabinas no precisan estar desplegadas en el mismo entorno que el sistema decide ya que se comunican por API.
+Decidimos que lo mejor sería reestructurar el repositorio creando una organización que contenga un repositorio por cada funcionalidad. Además, a excepción de la cabina web, las cabinas no precisan estar desplegadas en el mismo entorno que el sistema decide ya que se comunican por API.
 
 **Issue asociada** : [https://github.com/pablotabares/decide/issues/126](https://github.com/pablotabares/decide/issues/126)
 
@@ -294,23 +298,23 @@ Se le dio un nombre a cada repositorio (cada responsable se encargó de crear su
 
 Una vez creados los repositorios cada responsable copió su subsistema al nuevo repositorio. Los pasos a seguir, en el caso del subsistema &quot;telegram-bot&quot; fueron:
 
-1. 1)Clonar el repositorio en local, desde el directorio al que se quiere clonar el repositorio: &quot;git clone [https://github.com/ortosia-cabina/telegram-bot](https://github.com/ortosia-cabina/telegram-bot)&quot;
+1. 1)Clonar el repositorio en local, desde el directorio al que se quiere clonar el repositorio: `git clone https://github.com/ortosia-cabina/telegram-bot`
 2. 2)Cortar el contenido del subsistema de la rama ortosia-cabina y pegar en el directorio del nuevo repositorio.
 3. 3)Añadir un procfile al repositorio, se puede ver aquí [https://github.com/ortosia-cabina/telegram-bot/blob/dd5a4dc274e29c1502b49aef7288b2d59532c0c1/Procfile](https://github.com/ortosia-cabina/telegram-bot/blob/dd5a4dc274e29c1502b49aef7288b2d59532c0c1/Procfile)
 
  el contenido de dicho procfile.
 
-1. 4)Añadir los cambios al stage, en directorio del repositorio: &quot;git add .&quot; Este comando añade al stage todo los cambios en el repositorio.
-2. 5)Commitear el stage: &quot;git commit -m mensajedecommit&quot;
-3. 6)Pushear los commits del repositorio a origen: &quot;git push origin HEAD&quot; Este comando pushea los commits de la rama actual a origen.
+1. 4)Añadir los cambios al stage, en directorio del repositorio: `git add .` Este comando añade al stage todo los cambios en el repositorio.
+2. 5)Commitear el stage: `git commit -m mensajedecommit`
+3. 6)Pushear los commits del repositorio a origen: `git push origin HEAD` Este comando pushea los commits de la rama actual a origen.
 
 A continuación se cubren los pasos para hacer los sistemas funcionales en sus nuevos repositorios (descritos en la descripción de la issue) crear una aplicación en heroku para cada subsistema y actualizar cada procfile.
 
 En el caso del subsistema &quot;telegram-bot&quot;, para crear la aplicación en heroku:
 
-1. 1)Logear en Heroku, comando: &quot;heroku login&quot;, esto abrirá en el navegador el login de heroku.
-2. 2)Crear la aplicación heroku, comando: &quot;heroku create &quot;ortosia-telegram-bot&quot;&quot;
-3. 3)Añadiendo el remote, desde el directorio del repositorio: &quot;heroku git:remote -a &quot; ortosia-telegram-bot&quot;&quot;
+1. 1)Logear en Heroku, comando: `heroku login`, esto abrirá en el navegador el login de heroku.
+2. 2)Crear la aplicación heroku, comando: `heroku create "ortosia-telegram-bot"`
+3. 3)Añadiendo el remote, desde el directorio del repositorio: `heroku git:remote -a "ortosia-telegram-bot"`
 
 Una vez hecho esto se procedió a eliminar los recursos de la rama de ortosia-cabina del repositorio original. Para esto se eliminó del repositorio  local y se volvieron a seguir los pasos anteriores para confirmar, commitear y pushear los cambios a origen.
 
