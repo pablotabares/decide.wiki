@@ -20,9 +20,65 @@ Acordado el modo de descripción de los commits. Serán en inglés, con una brev
 
 Investigada forma de despliegue en Travis. Comentada la posibilidad de múltiples preguntas por votación. Implementado el primer nivel de pasillos autodesplegables en Unity.
 
+## 3 de diciembre de 2018
 
+Hablado con miembros de Ortosia-Voting para concertar reunión. Bot de Slack responde a peticiones por primera vez en local. Introducida primera hoja de estilo en interfaz web.
 
-El equipo debe gestionar un documento como diario del equipo en el que se vayan reflejando todas las decisiones importantes del mismo. Este diario puede llevarse de manera digital o física a decisión del equipo y para ello puede usarse cualquier herramienta que se considere necesaria. En cualquier caso el diario será uno de los entregables al final del proyecto. Debe contener las actas de las reuniones y las decisiones importantes que se tomaron. Vea ejemplos de años anteriores para elaborar el diario. Además de decir cuándo se han tomado las decisiones, añadir qué tiempos y tareas se decidieron y qué imputación en horas real se ha hecho. También, en caso se haber diferencias significativas, se debe hacer un agregado por miembros del grupo y el total de horas imputadas. De no haber diferencias explícitas se considerará que todos los miembros del proyecto han aportado por igual. Si se quieren hacer diferencias, sería conveniente hacer algo que desglose de mutuo acuerdo el grado de implicación en el proyecto, por ejemplo, en una escala de 1 a 5. Si esto no está puesto explícitamente, se considerará que todos han trabajado de manera similar. Si es posible, incluir una foto de cada miembro del grupo al lado de su nombre.
+## 5 de diciembre de 2018
+
+Reunión sobre la funcionalidad que necesitábamos para las múltiples preguntas por votación. Redactada acta de reunión extraordinaria. Revisión de funcionalidad de todos los subsistemas, con buenos resultados. Inicio de investigación conjunta para iniciar sesión en Decide mediante la API.
+
+## 8 de diciembre de 2018
+
+Reunión con Ortosia-Voting para tratar sobre las votaciones con múltiples preguntas. Acordada funcionalidad y esquema modificado, con especial atención a la retrocompatibilidad de llamadas. Realizaremos la mayor parte de esta funcionalidad nueva.
+
+## 11 de diciembre de 2018
+
+Descubrimiento de test unitarios de Unity, propuesta como característica opcional para M2. Primer despliegue en Heroku de bot de Telegram.
+
+## 13 de diciembre de 2018
+
+Primer inicio de sesión fructífero en Decide mediante la API. Implementación de este inicio de sesión en bot de Telegram
+
+## 14 de diciembre de 2018
+
+Implementación de inicio de sesión en bot de Slack. Primer despliegue de bot de Slack en Heroku. Ampliación de funcionalidad de cabina web.
+
+## 15 de diciembre de 2018
+
+Implementación de inicio de sesión en aplicación Unity. Reunión de revisión de milestone, test unitarios de Unity pospuestos al M3 con carácter opcional. Redactada acta de reunión de revisión de milestone.
+
+## 22 de diciembre de 2018
+
+Organizado el trabajo para navidades. Definidas las tareas que quedan en la reunión de inicio de milestone. Redactada acta de reunión.
+
+## 28 de diciembre de 2018
+
+No borrado el trabajo hecho hasta el momento por el Día de los Inocentes. Aplicación en Unity ya muestra el segundo nivel de pasillos con las aulas, correspondientes a votaciones y preguntas, respectivamente. Comienzo de investigación de algoritmo ElGamal.
+
+## 30 de diciembre de 2018
+
+Bot de Slack ya muestra las votaciones, las preguntas y las opciones. Aplicación de Unity muestra opciones en papeletas. Bot de Telegram ya permite seleccionar las respuestas a votaciones de múltiples preguntas, aunque no votar.
+
+## 2 de enero de 2019
+
+Bot de Slack ya permite seleccionar opciones de votaciones multipregunta. Aplicación de Unity añade urnas para seleccionar respuestas a votaciones multipregunta. Cabina web permite responder a votaciones multipregunta.
+
+## 8 de enero de 2019
+
+Optimizada aplicación en Unity para que solo cree los pasillos de las votaciones para las que el usuario tiene permiso. Bot de Telegram ya puede votar, aunque no usando ElGamal debido a la pobre implementación que presenta Decide.
+
+## 9 de enero de 2019
+
+Reunión de revisión. Los problemas de los test unitarios de Unity siguen igual, así que se ignorará esta característica. Redactada acta de reunión de revisión de iteración. Comprobados despliegues funcionales y con los correspondientes checks.
+
+## 11 de enero de 2019
+
+Se puede votar en el bot de Slack sin usar ElGamal por el mismo motivo que con el de Telegram. Expulsión del alumno Alex Volkov por no haber trabajado en el proyecto.
+
+## 13 de enero de 2019
+
+Se puede votar en la aplicación Unity sin usar ElGamal por el mismo motivo que con el de Telegram. Despliegue de aplicación Unity (subida de ejecutable) en itch.io. Finalizada documentación.
 
 
 
@@ -97,18 +153,7 @@ Asistentes:
 - Miguel Santos Batista
 - Mario Bizcocho González
 
-### **Reunión de revisión de milestone (15/12/2018)**
-
-En esta reunión se trató el estado de los distintos subsistemas. Todos los subsistemas iban bien encaminados, aunque había una sección (test unitarios de Unity) que estaba dando problemas (la habíamos programado como opcional), ya que la configuración de tests unitarios exigía reestructurar el esquema de compilación y no es fácil encontrar la documentación precisa. Acordamos posponer esto al tercer milestone, también con carácter opcional.
-
-Asistentes:
-
-- Alejandro Monteseirín Puig
-- Camila Reyes Aroca
-- Miguel Santos Batista
-- Mario Bizcocho González
-
-### **Reunión de inicio de milestone (15/12/2018)**
+### **Reunión de inicio de milestone (22/12/2018)**
 
 Se aborda el merge de preproducción hacia nuestra rama para incorporar funcionalidades manteniendo las de ambas ramas y se define el estado de completitud para cada subsistema. Se definen responsabilidades para la documentación a entregar.
 
@@ -121,7 +166,7 @@ Asistentes:
 
 ### **Reunión de revisión de milestone (09/01/2019)**
 
-Se comprueba el estado de todos los subsistemas. El de Unity presenta todavía un estado poco avanzado, pero el encargado del mismo se compromete a que estará en tiempo y manera y que esto responde a la organización del trabajo de otras asignaturas. El despliegue funciona en las plataformas correspondientes a cada herramienta.
+Se comprueba el estado de todos los subsistemas. El de Unity presenta un estado menos avanzado, pero el encargado de este se compromete a que estará en tiempo y manera y que su retraso responde a la organización del trabajo de otras asignaturas. El despliegue funciona en las plataformas correspondientes a cada herramienta.
 
 Asistentes:
 
