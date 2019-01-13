@@ -137,7 +137,7 @@ Como ejercicio sencillo y concreto de propuesta de cambio se pide modificar el s
 
 3. Una vez iniciado el servidor accederemos al enlace _localhost:8000/visualizer/id_ para comprobar que dicho cambio se ha realizado satisfactoriamente. Tras haber comprobado el cambio necesitaremos realizar un commit con el formato descrito en el apartado Gestión del código fuente al repositorio local mediante el comando _git commit -a_ y posteriormente el comando _git push_ finalizando así el proceso.
 
-Finalmente comprobaremos que se ha introducido el cambio en nuestra rama de **Github**, procederemos a cerrar la issue la cual aparecerá en la columna **Done** terminando así el ejercicio.
+Finalmente comprobaremos que se ha introducido el cambio en nuestra rama de **Github** y procederemos a cerrar la issue la cual aparecerá en la columna **Done** terminando así el ejercicio.
 
 
 ### 13. Conclusiones y trabajo futuro
