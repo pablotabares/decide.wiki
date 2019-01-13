@@ -49,7 +49,7 @@ La planificación del proyecto ha sido dividida en tres iteraciones, una por cad
 
 Asignado a: Pablo Perejón.
 
-**Segundo Milestone**: creación del método mencionado en el apartado anterior y de las gráficas _Doughnut_ sobre la participación y _Doughnut_ y _Semi-Doughnut_ sobre los resultados. 
+**Segundo Milestone**: creación del método mencionado en el apartado anterior y de las gráficas _Doughnut_ sobre la participación y, _Barras_ y _Polar_ sobre los resultados. 
 
 Método asignado a: Luis Candelario y Luis Gil.
 Gráficas asignadas a: Miguel Bermudo.
