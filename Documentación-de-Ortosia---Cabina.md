@@ -173,9 +173,9 @@ Es necesario asociar los commits a las issues como se explicará posteriormente 
 
 # Gestión de depuración
 
-se describirá el proceso de gestión de depuración que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
+El sistema de gestión de depuración seguido en nuestro proyecto ha sido simple debido a la naturaleza de nuestra distribución de trabajo, según la cual más o menos cada persona ha trabajado en su propio subsistema y no debería haber conflictos que afectasen al trabajo de otras personas. Sin embargo, sí hemos definido un proceso consistente en la apertura de una issue cuando se detectara algún fallo. Esta issue iría vinculada al milestone correspondiente, tendría asignado al encargado o encargados de solucionarlo y en la descripción se comentaría el tipo de error y qué sistema se prevé que esté afectado. Se le asignaría mínimo la etiqueta “bug”, la “invalid” y una de prioridad dependiendo de cómo de urgente fuera. El resto del mantenimiento sería como una issue convencional.
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
+Un ejemplo de gestión de depuración se puede ver en [este issue](https://github.com/pablotabares/decide/issues/61), en el que los cambios hechos por el grupo de Store hicieron fallar nuestros tests. Se asignó a Camila Reyes y Miguel Santos como encargados de solucionar los errores por nuestro lado, además de etiquetas “bug”, “invalid” y “priority: medium”. Se asignó al M2 y se puso en To Do en el tablero. Cuando Miguel Santos empezó a trabajar en solucionarlo se pasó a In progress, luego hubo una serie de commits relacionados con la solución de este problema, se asignó a In revisión, se vio que seguía sin funcionar, se movió de nuevo a To do, y se solucionaron los errores durante un merge con la rama de preproducción, cerrando la issue.
 
 # Gestión del código fuente
 
