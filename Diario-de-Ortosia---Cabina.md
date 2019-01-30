@@ -80,7 +80,18 @@ Se puede votar en el bot de Slack sin usar ElGamal por el mismo motivo que con e
 
 Se puede votar en la aplicación Unity sin usar ElGamal por el mismo motivo que con el de Telegram. Despliegue de aplicación Unity (subida de ejecutable) en itch.io. Finalizada documentación.
 
+## 28 de enero de 2019
 
+Se ha creado una pequeña pila de tests para el bot de telegram, que testean la API de decide. Esto es debido a que de momento, no hay forma de probar el bot de telegram como tal. Se ha creado un archivo .travis.yml para integrar la aplicación con Travis y ejecutar los tests al realizar algún cambio en el código.
+
+## 29 de enero de 2019
+
+Se ha comenzado a implementar la integración de Travis y Heroku.
+
+## 30 de enero de 2019
+
+Se ha terminado la implementación de Travis y Heroku: Tras un build exitoso de Travis, el bot de Telegram se despliega en Heroku.
+Además se ha integrado SonarQube para analizar el código durante el build de Travis.
 
 # ACTAS DE REUNIONES
 
