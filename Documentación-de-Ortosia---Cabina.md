@@ -104,6 +104,9 @@ Para planificar los hitos nos hemos reunido después de cada hito para planifica
 - Rama lanzable en heroku (Camila)
 - Documentación entregada antes del día 13/01/19 (Mario y Miguel)
 
+**Milestone 4:**
+- Integración continua en el proyecto del bot de telegram (despliegue en Heroku mediante Travis) (Camila)
+
 Cada miembro del grupo se hizo responsable de la división de las tareas asignadas en issues asignadas al Project de GitHub del grupo de trabajo y de tener dichas issues listas para cada milestone. Más información en Gestión de código fuente y Gestión de incidencias.
 
 # Entorno de desarrollo
@@ -150,7 +153,7 @@ Para realizar los commits y push a git correspondientes al bot de slack se ha ut
 
 También se ha utilizado Python para Windows mediante una consola [_cygwin_](https://www.cygwin.com/)para realizar los despliegues en local y poder testear el bot sin necesidad de desplegar continuamente en Heroku.
 
-**Telegram-bot:** Para el desarrollo de este bot se usado Visual Studio Code, nuevamente. Se han usado las mismas extensiones que en el caso del bot de Slack, es decir, la extensión oficial de Python además Indent-rainbox para facilitar la indentación.
+**Telegram-bot:** Para el desarrollo de este bot se ha usado Visual Studio Code, nuevamente. Se han usado las mismas extensiones que en el caso del bot de Slack, es decir, la extensión oficial de Python además Indent-rainbox para facilitar la indentación.
 
 Para subir los cambios al repositorio de GitHub, actualizar, etc., se ha usado siempre la línea de comandos de Git.
 
@@ -235,7 +238,7 @@ Durante la build de travis se realizan las siguientes acciones:
 
 [https://github.com/pablotabares/decide/blob/ortosia-cabina/.travis.yml](https://github.com/pablotabares/decide/blob/ortosia-cabina/.travis.yml)
 
-
+En el caso del bot de Telegram, al realizar un push a cualquier rama se ejecuta una nueva build en Travis. En dicha build se ordena el análisis del código mediante SonarQube, y además se pasan los tests. Si estos resultan exitosos, la aplicación es desplegada automáticamente en Heroku.
 
 # Gestión de liberaciones, despliegue y entregas
 
